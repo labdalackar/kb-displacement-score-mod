@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "knockbackmeter",
+  "version": "${version}",
+  "name": "Knockback Meter",
+  "description": "Shows how far you knocked back the entity you hit. Optional rolling average and knockback angle. Config via Mod Menu.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.knockbackmeter.KnockbackMeterClient"],
+    "modmenu": ["com.knockbackmeter.ModMenuIntegration"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
